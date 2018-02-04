@@ -24,7 +24,7 @@
     "url": "https://github.com/abouolia/sticky-sidebar/issues"
   },
   "scripts": {
-    "build": "gulp",
+    "build": "node init && gulp",
     "test": "mocha --compilers js:babel-core/register"
   },
   "repository": {
