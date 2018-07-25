@@ -2,3 +2,4 @@
 /bower_components/
 /_site/
 package-lock.json
+config.bat
